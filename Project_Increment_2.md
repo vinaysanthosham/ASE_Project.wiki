@@ -111,11 +111,19 @@ for password.
 
 **1. Register**
 
+![](https://github.com/vinaysanthosham/ASE_Project/blob/master/ASE%20Project/Documentation/register.PNG)
+
 **2. On successful register:**
+
+![](https://github.com/vinaysanthosham/ASE_Project/blob/master/ASE%20Project/Documentation/regsuccess.PNG)
 
 **3. On Entering Invalid Credentials:**
 
+![](https://github.com/vinaysanthosham/ASE_Project/blob/master/ASE%20Project/Documentation/regisunsuccess.PNG)
+
 ## Home Page:
+
+![](https://github.com/vinaysanthosham/ASE_Project/blob/master/ASE%20Project/Documentation/home.PNG)
 
 In the home page we have implemented two functionalities.
 
@@ -125,6 +133,10 @@ In this we are getting locations of nearest pharmacy stores
 based on the device location. It will display the map
 markers on google maps.
 
+![](https://github.com/vinaysanthosham/ASE_Project/blob/master/ASE%20Project/Documentation/nearestpharmacy.PNG)
+
+![](https://github.com/vinaysanthosham/ASE_Project/blob/master/ASE%20Project/Documentation/mapmarkers.PNG)
+
 **2. Drug side effects**
 
 Here the user will take the picture of the drug and we will
@@ -132,6 +144,10 @@ detect the text from the image and we will use the drug
 API to find the side effects of the drugs. For now we had
 done the text detection part the rest will be implemented in
 next increment.
+
+![](https://github.com/vinaysanthosham/ASE_Project/blob/master/ASE%20Project/Documentation/textdetection.PNG)
+
+![](https://github.com/vinaysanthosham/ASE_Project/blob/master/ASE%20Project/Documentation/textdetectionoutput.PNG)
 
 ## Project Management
 
