@@ -96,7 +96,11 @@ mentioned as steps in the below screen shots.
 design and user input fields are mentioned here for the
 application.
 
+![](https://github.com/vinaysanthosham/ASE_Project/blob/master/ASE%20Project/Documentation/login.PNG)
+
 **2. On unsuccessful login:**
+
+![](https://github.com/vinaysanthosham/ASE_Project/blob/master/ASE%20Project/Documentation/loginunsucc.PNG)
 
 **Registration:**
 
