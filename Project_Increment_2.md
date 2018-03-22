@@ -3,13 +3,13 @@
 
 Team Members: 
 
-              Vineeth Reddy Kottam -15,
+              Vineeth Reddy Kottam - 15,
 
-              Naga Sirisha Sunkara -40,
+              Naga Sirisha Sunkara - 40,
 
-              Vinay Santhosham     -32,
+              Vinay Santhosham     - 32,
 
-              Venkata Bhavesh Polareddy -28
+              Venkata Bhavesh Polareddy - 28
   
 Class Id: 15,40,32,28
 
