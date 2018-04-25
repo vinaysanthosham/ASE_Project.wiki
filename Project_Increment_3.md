@@ -131,7 +131,9 @@ API to find the side effects of the drugs. For now we had
 done the text detection part the rest will be implemented in
 next increment.
 
+**Vuforia Output**: As of now, we are able to show the text detected from the moving target.
 
+!()[https://github.com/vinaysanthosham/ASE_Project/blob/master/ASE%20Project/Documentation/Vuforia.png]
 
 
 
@@ -140,17 +142,14 @@ next increment.
 ### 1. Completed Tasks
 The following tasks are completed in increment-2,
 1. Completed designing Login and Register Pages
-1. Validating the user based on credentials
-1. Displaying the nearby pharmacy stores in particular location using FourSquare API
-1. Displaying the map markers on the maps using google Maps API
-1. Detecting text from the image using Google Cloud Vision API
-
-### 2. Work to be Completed
-Tasks to be completed are,
-1. Adding Layouts for other pages
-1. Completing other pages by using ApiMedic API
-1. Integrating Augmented reality
-1. Displaying drug side effects
+2. Validating the user based on credentials
+3. Displaying the nearby pharmacy stores in particular location using FourSquare API
+4. Displaying the map markers on the maps using google Maps API
+5. Detecting text from the image using Google Cloud Vision API
+6. Adding Layouts for other pages
+7. Completing other pages by using ApiMedic API
+8. Integrating Augmented reality
+9. Displaying drug side effects
 
 ## References
 
