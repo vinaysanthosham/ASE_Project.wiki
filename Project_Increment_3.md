@@ -109,7 +109,7 @@ for password.
 
 ## Home Page:
 
-![](https://github.com/vinaysanthosham/ASE_Project/blob/master/ASE%20Project/Documentation/home.PNG)
+![](https://github.com/vinaysanthosham/ASE_Project/blob/master/ASE%20Project/Documentation/Home%20Page.jpeg)
 
 In the home page we have implemented two functionalities.
 
@@ -131,9 +131,9 @@ API to find the side effects of the drugs. For now we had
 done the text detection part the rest will be implemented in
 next increment.
 
-![](https://github.com/vinaysanthosham/ASE_Project/blob/master/ASE%20Project/Documentation/textdetection.PNG)
 
-![](https://github.com/vinaysanthosham/ASE_Project/blob/master/ASE%20Project/Documentation/textdetectionoutput.PNG)
+
+
 
 ## Project Management
 
