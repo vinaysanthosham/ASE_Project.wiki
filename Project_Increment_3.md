@@ -133,7 +133,7 @@ next increment.
 
 **Vuforia Output**: As of now, we are able to show the text detected from the moving target.
 
-!()[https://github.com/vinaysanthosham/ASE_Project/blob/master/ASE%20Project/Documentation/Vuforia.png]
+![](https://github.com/vinaysanthosham/ASE_Project/blob/master/ASE%20Project/Documentation/Vuforia.png)
 
 
 
